@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-23T13:53:48",
+    "generated_at": "2026-11-30T14:45:14",
     "script": "process_indicators.py",
     "source_url": "data/processed/worldbank_indicators.json",
-    "fetched_at": "2026-11-23T13:52:49",
+    "fetched_at": "2026-11-30T14:43:16",
     "wb_data_status": "live",
     "countries": 17,
     "sea_countries": 11,
