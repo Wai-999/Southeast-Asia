@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T00:17:41",
+    "generated_at": "2026-12-22T13:43:57",
     "script": "generate_alerts.py",
     "source_url": "data/processed/indicators_dashboard.json",
     "fetched_at": "2026-12-21T11:34:41",
@@ -52,7 +52,7 @@
       "severity_class": "sev-warning",
       "chart_hint": "bar",
       "metric_to_highlight": "top_export_partner_share",
-      "generated_at": "2026-12-22T00:17:41",
+      "generated_at": "2026-12-22T13:43:57",
       "source_url": "data/processed/indicators_dashboard.json"
     },
     {
@@ -83,7 +83,7 @@
       "severity_class": "sev-warning",
       "chart_hint": "bar",
       "metric_to_highlight": "top_export_partner_share",
-      "generated_at": "2026-12-22T00:17:41",
+      "generated_at": "2026-12-22T13:43:57",
       "source_url": "data/processed/indicators_dashboard.json"
     },
     {
@@ -113,7 +113,7 @@
       "severity_class": "sev-info",
       "chart_hint": "bar",
       "metric_to_highlight": "top_export_partner_share",
-      "generated_at": "2026-12-22T00:17:41",
+      "generated_at": "2026-12-22T13:43:57",
       "source_url": "data/processed/indicators_dashboard.json"
     },
     {
@@ -143,7 +143,7 @@
       "severity_class": "sev-info",
       "chart_hint": "bar",
       "metric_to_highlight": "top_export_partner_share",
-      "generated_at": "2026-12-22T00:17:41",
+      "generated_at": "2026-12-22T13:43:57",
       "source_url": "data/processed/indicators_dashboard.json"
     },
     {
@@ -173,7 +173,7 @@
       "severity_class": "sev-info",
       "chart_hint": "bar",
       "metric_to_highlight": "top_export_partner_share",
-      "generated_at": "2026-12-22T00:17:41",
+      "generated_at": "2026-12-22T13:43:57",
       "source_url": "data/processed/indicators_dashboard.json"
     },
     {
@@ -203,7 +203,7 @@
       "severity_class": "sev-info",
       "chart_hint": "bar",
       "metric_to_highlight": "top_export_partner_share",
-      "generated_at": "2026-12-22T00:17:41",
+      "generated_at": "2026-12-22T13:43:57",
       "source_url": "data/processed/indicators_dashboard.json"
     }
   ],
@@ -237,7 +237,7 @@
         "severity_class": "sev-warning",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       }
     ],
@@ -270,7 +270,7 @@
         "severity_class": "sev-warning",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       }
     ],
@@ -302,7 +302,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       }
     ],
@@ -334,7 +334,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       }
     ],
@@ -366,7 +366,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       }
     ],
@@ -398,7 +398,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       }
     ]
@@ -433,7 +433,7 @@
         "severity_class": "sev-warning",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       },
       {
@@ -464,7 +464,7 @@
         "severity_class": "sev-warning",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       },
       {
@@ -494,7 +494,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       },
       {
@@ -524,7 +524,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       },
       {
@@ -554,7 +554,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       },
       {
@@ -584,7 +584,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       }
     ]
@@ -620,7 +620,7 @@
         "severity_class": "sev-warning",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       },
       {
@@ -651,7 +651,7 @@
         "severity_class": "sev-warning",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       }
     ],
@@ -683,7 +683,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       },
       {
@@ -713,7 +713,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       },
       {
@@ -743,7 +743,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       },
       {
@@ -773,7 +773,7 @@
         "severity_class": "sev-info",
         "chart_hint": "bar",
         "metric_to_highlight": "top_export_partner_share",
-        "generated_at": "2026-12-22T00:17:41",
+        "generated_at": "2026-12-22T13:43:57",
         "source_url": "data/processed/indicators_dashboard.json"
       }
     ]
